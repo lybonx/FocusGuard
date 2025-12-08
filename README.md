@@ -17,14 +17,14 @@
 3.  **시각적 알림:** 직관적인 UI(색상 변화, 텍스트)로 사용자에게 경고
 
 ## 💻 Tech Stack (사용 기술)
-* **Language:** Python 3.x
+* **Language:** Python 3.13.9
 * **Libraries:** OpenCV, NumPy
 * **Environment:** Visual Studio Code, Git/GitHub
 
 ## 🚀 Installation & Usage (설치 및 실행)
 
 ### 1. 환경 설정
-이 프로젝트는 Python 3.x 환경에서 실행됩니다.
+이 프로젝트는 Python 3.13.9 환경에서 실행됩니다.
 
 ```bash
 # Repository 복제
